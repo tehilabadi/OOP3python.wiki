@@ -17,6 +17,8 @@ this method removes the given node from the graph and all the edges associated t
 this method removes the edge between the two given nodes<br>
 ![image](https://user-images.githubusercontent.com/74323809/103817201-e267a500-506e-11eb-9f15-60d32ff22a85.png)<br>
 ![image](https://user-images.githubusercontent.com/74323809/103817309-1fcc3280-506f-11eb-95e2-125d9a876d52.png)<br>
+this method creates a visual image of the graph.<br>
+![image](https://user-images.githubusercontent.com/74323809/104134908-3f2bce00-5395-11eb-9dd4-c2f2ff4b2f02.png)<br>
 
 
 
